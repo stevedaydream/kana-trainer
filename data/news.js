@@ -7,6 +7,253 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "動物園の赤ちゃんパンダ、名前が決まりました！",
+        "furigana": "どうぶつえんのあかちゃんパンダ、なまえがきまりました！",
+        "zh": "動物園的熊貓寶寶，名字決定了！",
+        "en": "Zoo's Baby Panda, Name Decided!"
+      },
+      "source": {
+        "title": "赤ちゃんパンダの名前決定！",
+        "publisher": "上野動物園",
+        "url": "https://www.ueno-zoo.jp/",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "上野動物園に、かわいい赤ちゃんパンダがいます。たくさんの人が、このパンダの名前を考えました。そして、ついに名前が決まりました。「シャオシャオ」と「レイレイ」です。男の子と女の子の双子です。みんな、この名前をとても気に入っています。",
+          "furigana": "うえのどうぶつえんに、かわいいあかちゃんパンダがいます。たくさんのひとが、このパンダのなまえをかんがえました。そして、ついにまえがきまりました。「シャオシャオ」と「レイレイ」です。おとこのことおんなのこのふたごです。みんな、このなまえをとてもきにいっています。",
+          "zh": "上野動物園裡，有一對可愛的熊貓寶寶。很多人都想了這些熊貓的名字。然後，名字終於決定了。是「曉曉」和「蕾蕾」。他們是一對龍鳳胎。大家都很喜歡這些名字。",
+          "en": "At Ueno Zoo, there are cute baby pandas. Many people thought about names for these pandas. And finally, the names were decided. They are \"Xiao Xiao\" and \"Lei Lei.\" They are boy and girl twins. Everyone really likes these names."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "動物園",
+          "reading": "どうぶつえん",
+          "zh": "動物園",
+          "en": "zoo",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "動物園でパンダを見ました。",
+            "zh": "我在動物園看到了熊貓。"
+          }
+        },
+        {
+          "word": "赤ちゃん",
+          "reading": "あかちゃん",
+          "zh": "嬰兒、寶寶",
+          "en": "baby",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "かわいい赤ちゃんが生まれました。",
+            "zh": "可愛的寶寶出生了。"
+          }
+        },
+        {
+          "word": "名前",
+          "reading": "なまえ",
+          "zh": "名字",
+          "en": "name",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あなたの名前は何ですか。",
+            "zh": "你叫什麼名字？"
+          }
+        },
+        {
+          "word": "決まる",
+          "reading": "きまる",
+          "zh": "決定",
+          "en": "to be decided",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "旅行の日程が決まりました。",
+            "zh": "旅行的日程決定了。"
+          }
+        },
+        {
+          "word": "双子",
+          "reading": "ふたご",
+          "zh": "雙胞胎",
+          "en": "twins",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "彼らは双子の兄弟です。",
+            "zh": "他們是雙胞胎兄弟。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "〜に〜がいます",
+          "zh": "在～有～（用於人或動物）",
+          "en": "There is/are ~ in/at ~ (for animate objects)",
+          "example": {
+            "ja": "部屋に猫がいます。",
+            "zh": "房間裡有貓。"
+          },
+          "note": "表示某處存在人或動物。對於無生命物體則用「〜に〜があります」。"
+        },
+        {
+          "point": "〜を考えます",
+          "zh": "思考～、考慮～",
+          "en": "to think about ~",
+          "example": {
+            "ja": "新しい計画を考えます。",
+            "zh": "我會考慮新計畫。"
+          },
+          "note": "「〜を」是直接受詞助詞，表示動詞動作的對象。"
+        },
+        {
+          "point": "〜と〜です",
+          "zh": "是～和～",
+          "en": "It is ~ and ~",
+          "example": {
+            "ja": "好きな食べ物は寿司とラーメンです。",
+            "zh": "喜歡的食物是壽司和拉麵。"
+          },
+          "note": "用「と」連接兩個名詞，表示並列關係。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "「動物園」の正しい読み方はどれですか？",
+            "zh": "「動物園」的正確讀法是哪個？"
+          },
+          "audioText": "",
+          "options": [
+            "どうぶつえん",
+            "どうぶつその",
+            "どうぶつえんん",
+            "どうぶつえ"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "「動物園」的日文讀音是「どうぶつえん」。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「赤ちゃん」は日本語で何ですか？",
+            "zh": "「Baby」用日語怎麼說？"
+          },
+          "audioText": "",
+          "options": [
+            "おとな",
+            "こども",
+            "赤ちゃん",
+            "おじいさん"
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "「赤ちゃん」是日語中「嬰兒、寶寶」的意思。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "次の文で正しい助詞を選んでください。「部屋（　）猫がいます。」",
+            "zh": "請在下列句子中選擇正確的助詞：「房間（　）有貓。」"
+          },
+          "audioText": "",
+          "options": [
+            "は",
+            "に",
+            "を",
+            "で"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "表示存在地點時，對於人或動物，使用助詞「に」。"
+          }
+        },
+        {
+          "type": "listening",
+          "prompt": {
+            "ja": "次の音声を聞いて、正しい文を選んでください。",
+            "zh": "請聽以下音頻，選擇正確的句子。"
+          },
+          "audioText": "なまえがきまりました。",
+          "options": [
+            "名前が決まりました。",
+            "名前が分かりました。",
+            "名前が書きました。",
+            "名前が食べました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "音頻說的是「なまえがきまりました。」，意為「名字決定了。」"
+          }
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "ja": "上野動物園に、かわいい赤ちゃん（　）がいます。",
+            "zh": "上野動物園裡，有可愛的熊貓寶寶。"
+          },
+          "audioText": "",
+          "options": [
+            "犬",
+            "猫",
+            "パンダ",
+            "鳥"
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "根據文章內容，動物園裡的是「パンダ」（熊貓）。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "かわいい赤ちゃんパンダ",
+          "furigana": "かわいいあかちゃんパンダ",
+          "accept": [
+            "かわいいあかちゃんパンダ",
+            "可愛い赤ちゃんパンダ"
+          ],
+          "hint": "Cute baby panda"
+        },
+        {
+          "ja": "名前が決まりました",
+          "furigana": "なまえがきまりました",
+          "accept": [
+            "なまえがきまりました",
+            "名前が決まりました"
+          ],
+          "hint": "The name was decided"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "動物園にパンダがいます。",
+          "furigana": "どうぶつえんにパンダがいます。",
+          "zh": "動物園裡有熊貓。",
+          "focus": "intonation",
+          "linking": ""
+        },
+        {
+          "ja": "名前はシャオシャオです。",
+          "furigana": "なまえはシャオシャオです。",
+          "zh": "名字是曉曉。",
+          "focus": "pacing",
+          "linking": ""
+        }
+      ],
+      "id": "daily-2026-11-30-N5",
+      "date": "2026-11-30",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "猫は魚が好き？本当は？",
         "furigana": "ねこはさかながすき？ほんとうは？",
         "zh": "猫喜欢鱼吗？真相是？",
@@ -14991,243 +15238,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-09-25-N5",
       "date": "2026-09-25",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "桜が咲きました！",
-        "furigana": "さくらがさきました！",
-        "zh": "櫻花開了！",
-        "en": "Cherry Blossoms Have Bloomed!"
-      },
-      "source": {
-        "title": "日本各地の桜開花情報",
-        "publisher": "ウェザーニュース",
-        "url": "https://weathernews.jp/s/topics/202403/290155/",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "日本にはきれいな桜がたくさんあります。3月の終わりに、東京で桜が咲きました。これは、去年より少し遅いです。でも、京都や大阪でも、もうすぐ桜が咲きます。みんな、桜を見に行きます。",
-          "furigana": "にほんにはきれいなさくらがたくさんあります。さんがつのおわりに、とうきょうでさくらがさきました。これは、きょねんよりすこしおそいです。でも、きょうとやおおさかでも、もうすぐさくらがさきます。みんな、さくらをみにいきます。",
-          "zh": "日本有很多漂亮的櫻花。三月底，東京的櫻花開了。這比去年晚了一點點。但是，京都和大阪的櫻花也很快就會開了。大家都會去看櫻花。",
-          "en": "Japan has many beautiful cherry blossoms. At the end of March, cherry blossoms bloomed in Tokyo. This is a little later than last year. However, cherry blossoms will soon bloom in Kyoto and Osaka too. Everyone goes to see the cherry blossoms."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "きれい",
-          "reading": "きれい",
-          "zh": "漂亮",
-          "en": "beautiful, clean",
-          "pos": "な-adjective",
-          "jlpt": "N5",
-          "example": {
-            "ja": "この花はとてもきれいです。",
-            "zh": "這朵花很漂亮。"
-          }
-        },
-        {
-          "word": "たくさん",
-          "reading": "たくさん",
-          "zh": "很多",
-          "en": "many, much",
-          "pos": "adverb",
-          "jlpt": "N5",
-          "example": {
-            "ja": "ここに本がたくさんあります。",
-            "zh": "這裡有很多書。"
-          }
-        },
-        {
-          "word": "終わり",
-          "reading": "おわり",
-          "zh": "結束",
-          "en": "end",
-          "pos": "noun",
-          "jlpt": "N5",
-          "example": {
-            "ja": "この映画の終わりは悲しいです。",
-            "zh": "這部電影的結局很悲傷。"
-          }
-        },
-        {
-          "word": "咲きます",
-          "reading": "さきます",
-          "zh": "開花",
-          "en": "to bloom",
-          "pos": "verb",
-          "jlpt": "N5",
-          "example": {
-            "ja": "春に桜が咲きます。",
-            "zh": "春天櫻花會開。"
-          }
-        },
-        {
-          "word": "もうすぐ",
-          "reading": "もうすぐ",
-          "zh": "馬上、很快",
-          "en": "soon, very soon",
-          "pos": "adverb",
-          "jlpt": "N5",
-          "example": {
-            "ja": "もうすぐバスが来ます。",
-            "zh": "公車很快就來了。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜が あります／います",
-          "zh": "有…（表示存在）",
-          "en": "There is/are... (indicates existence)",
-          "example": {
-            "ja": "日本にはきれいな桜がたくさんあります。",
-            "zh": "日本有很多漂亮的櫻花。"
-          },
-          "note": "用於表示無生命物體（あります）或有生命物體（います）的存在。"
-        },
-        {
-          "point": "〜で",
-          "zh": "在…（表示地點）",
-          "en": "at/in... (indicates location)",
-          "example": {
-            "ja": "東京で桜が咲きました。",
-            "zh": "櫻花在東京開了。"
-          },
-          "note": "助詞「で」用於表示動作發生的地點。"
-        },
-        {
-          "point": "〜より",
-          "zh": "比…",
-          "en": "than...",
-          "example": {
-            "ja": "これは、去年より少し遅いです。",
-            "zh": "這比去年晚了一點點。"
-          },
-          "note": "用於比較，表示「A比B...」。"
-        },
-        {
-          "point": "〜に 行きます",
-          "zh": "去…（做某事）",
-          "en": "go to... (to do something)",
-          "example": {
-            "ja": "みんな、桜を見に行きます。",
-            "zh": "大家都會去看櫻花。"
-          },
-          "note": "動詞ます形去掉ます後接「に 行きます」，表示去某地做某事。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "「桜が咲きました」の意味は何ですか？",
-            "zh": "「桜が咲きました」是什麼意思？"
-          },
-          "audioText": "桜が咲きました",
-          "options": [
-            "Cherry blossoms are beautiful.",
-            "Cherry blossoms have bloomed.",
-            "Cherry blossoms are many.",
-            "Cherry blossoms are late."
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "「咲きました」是動詞「咲く」（開花）的過去式，表示花已經開了。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「たくさん」の反対の言葉は何ですか？",
-            "zh": "「たくさん」的反義詞是什麼？"
-          },
-          "options": [
-            "少し (sukoshi)",
-            "きれい (kirei)",
-            "終わり (owari)",
-            "もうすぐ (mousugu)"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「たくさん」是很多，「少し」是很少，所以是反義詞。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "次の文の（　　）に正しい助詞を入れてください：東京（　　）桜が咲きました。",
-            "zh": "請在下面句子的括號中填入正確的助詞：東京（　　）櫻花開了。"
-          },
-          "options": [
-            "が",
-            "に",
-            "で",
-            "を"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "動詞「咲きます」的發生地點用助詞「で」。"
-          }
-        },
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "ニュースによると、東京の桜は去年よりどうでしたか？",
-            "zh": "根據新聞，東京的櫻花比去年如何？"
-          },
-          "options": [
-            "早かった (hayakatta)",
-            "遅かった (osokatta)",
-            "同じだった (onaji datta)",
-            "もっときれいだった (motto kirei datta)"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "摘要中提到「これは、去年より少し遅いです。」（這比去年晚了一點點）。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "みんな、桜を（　　）に行きます。",
-            "zh": "大家都會去（　　）櫻花。"
-          },
-          "options": [
-            "食べ",
-            "買い",
-            "見",
-            "飲み"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「桜を見に行きます」表示去看櫻花。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "日本にはきれいな桜がたくさんあります。",
-          "furigana": "にほんにはきれいなさくらがたくさんあります。",
-          "accept": [
-            "にほんにはきれいなさくらがたくさんあります",
-            "日本にはきれいな桜がたくさんあります"
-          ],
-          "hint": "日本、きれい、桜、たくさん"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "東京で桜が咲きました。",
-          "furigana": "とうきょうでさくらがさきました。",
-          "zh": "東京的櫻花開了。",
-          "focus": "intonation",
-          "linking": "「東京で」的「で」輕讀，和「桜が」的「が」輕讀，注意整體語氣的平穩。"
-        }
-      ],
-      "id": "daily-2026-09-24-N5",
-      "date": "2026-09-24",
       "level": "N5"
     }
   ]
