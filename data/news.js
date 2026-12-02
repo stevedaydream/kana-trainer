@@ -7,6 +7,254 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "新しいロボットがパンを売ります",
+        "furigana": "あたらしいろぼっとがぱんをうります",
+        "zh": "新型機器人賣麵包",
+        "en": "A new robot sells bread"
+      },
+      "source": {
+        "title": "パン屋のロボットニュース",
+        "publisher": "日本ニュース",
+        "url": "https://example.com/robot-bakery",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "東京の店に、新しいロボットがきました。",
+          "furigana": "とうきょうのみせに、あたらしいろぼっとがきました。",
+          "zh": "東京的店裡來了一台新機器人。",
+          "en": "A new robot has arrived at a shop in Tokyo."
+        },
+        {
+          "ja": "このロボットは、毎日おいしいパンを作ります。",
+          "furigana": "このろぼっとは、まいにちおいしいぱんをつくります。",
+          "zh": "這台機器人每天製作美味的麵包。",
+          "en": "This robot makes delicious bread every day."
+        },
+        {
+          "ja": "お客さんはロボットからパンを買うことができます。",
+          "furigana": "おきゃくさんはろぼっとからぱんをかうことができます。",
+          "zh": "客人可以向機器人購買麵包。",
+          "en": "Customers can buy bread from the robot."
+        },
+        {
+          "ja": "みんなはとてもうれしいです。",
+          "furigana": "みんなはとてもうれしいです。",
+          "zh": "大家都非常高興。",
+          "en": "Everyone is very happy."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ロボット",
+          "reading": "ろぼっと",
+          "zh": "機器人",
+          "en": "robot",
+          "pos": "名詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "店にロボットがいます。",
+            "zh": "店裡有機器人。"
+          }
+        },
+        {
+          "word": "パン",
+          "reading": "ぱん",
+          "zh": "麵包",
+          "en": "bread",
+          "pos": "名詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "朝ごはんにパンを食べます。",
+            "zh": "早餐吃麵包。"
+          }
+        },
+        {
+          "word": "作る",
+          "reading": "つくる",
+          "zh": "製作",
+          "en": "to make",
+          "pos": "動詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "料理を作ります。",
+            "zh": "做菜。"
+          }
+        },
+        {
+          "word": "買う",
+          "reading": "かう",
+          "zh": "買",
+          "en": "to buy",
+          "pos": "動詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "本を買います。",
+            "zh": "買書。"
+          }
+        },
+        {
+          "word": "店",
+          "reading": "みせ",
+          "zh": "店鋪",
+          "en": "shop",
+          "pos": "名詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "この店は大きいです。",
+            "zh": "這家店很大。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～から (from/because)",
+          "zh": "表示「從……」或「因為……」。此處表示動作的出處「從機器人那裡」。",
+          "en": "Indicates origin or source.",
+          "example": {
+            "ja": "ロボットからパンを買います。",
+            "zh": "向機器人買麵包。"
+          },
+          "note": "N5 基本助詞之一。"
+        },
+        {
+          "point": "～ることができます (can do)",
+          "zh": "表示能夠做某事。",
+          "en": "Expresses ability or possibility.",
+          "example": {
+            "ja": "日本語を話すことができます。",
+            "zh": "會說日語。"
+          },
+          "note": "動詞原形 + ことができます"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "店にきたのは何ですか。",
+            "zh": "來到店裡的是什麼？"
+          },
+          "audioText": "店にきたのは何ですか。",
+          "options": [
+            "ロボット",
+            "いぬ",
+            "ねこ",
+            "くるま"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "文章提到東京的店裡來了一台新機器人。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「作る」の正しい読み方はどれですか。",
+            "zh": "「作る」的正確讀音是什麼？"
+          },
+          "audioText": "作るの読み方はどれですか。",
+          "options": [
+            "かう",
+            "つくる",
+            "みる",
+            "たべる"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「作る」讀作「つくる」，意思是製作。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "ロボット（　）パンを買います。正しい助詞を選んでください。",
+            "zh": "請選擇正確的助詞：ロボット（　）パンを買います。"
+          },
+          "audioText": "ロボットからパンを買います。",
+          "options": [
+            "を",
+            "に",
+            "から",
+            "で"
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "表示從某人或某處買東西，用「から」。"
+          }
+        },
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットは毎日何を作りますか。",
+            "zh": "機器人每天做什麼？"
+          },
+          "audioText": "ロボットは毎日何を作りますか。",
+          "options": [
+            "ごはん",
+            "パン",
+            "ケーキ",
+            "おにぎり"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "文章中提到機器人每天製作美味的麵包。"
+          }
+        },
+        {
+          "type": "listening",
+          "prompt": {
+            "ja": "音声を聞いて、正しい文を選んでください。",
+            "zh": "請聽語音，選出正確的句子。"
+          },
+          "audioText": "みんなはとてもうれしいです。",
+          "options": [
+            "みんなはとてもかなしです。",
+            "みんなはとてもうれしいです。",
+            "みんなはげんきではありません。",
+            "みんなはパンを作りません。"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "音頻讀出的是「みんなはとてもうれしいです。」（大家都非常高興）。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "東京の店に、新しいロボットがきました。",
+          "furigana": "とうきょうのみせに、あたらしいろぼっとがきました。",
+          "accept": [
+            "東京の店に、新しいロボットがきました。",
+            "とうきょうのみせに、あたらしいろぼっとがきました。"
+          ],
+          "hint": "東京的店來了新機器人"
+        },
+        {
+          "ja": "このロボットは、毎日おいしいパンを作ります。",
+          "furigana": "このろぼっとは、まいにちおいしいぱんをつくります。",
+          "accept": [
+            "このロボットは、毎日おいしいパンを作ります。",
+            "このろぼっとは、まいにちおいしいぱんをつくります。"
+          ],
+          "hint": "每天做麵包"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "ロボットからパンを買うことができます。",
+          "furigana": "ろぼっとからぱんをかうことができます。",
+          "zh": "可以向機器人買麵包。",
+          "focus": "pacing",
+          "linking": "「から」與「パン」之間稍微停頓，讓句子結構更清晰。"
+        }
+      ],
+      "id": "daily-2026-12-02-N5",
+      "date": "2026-12-02",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "桜の開花、今年は早い？",
         "furigana": "さくらのかいか、ことしははやい？",
         "zh": "櫻花開花，今年會很早嗎？",
@@ -15051,237 +15299,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-09-27-N5",
       "date": "2026-09-27",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "桜の開花、今年は早いです",
-        "furigana": "さくらのかいか、ことしははやいです",
-        "zh": "櫻花開花，今年很早",
-        "en": "Cherry Blossom Bloom is Early This Year"
-      },
-      "source": {
-        "title": "今年の桜、開花は早め？",
-        "publisher": "ウェザーニュース",
-        "url": "https://weathernews.jp/s/topics/202403/190015/",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "日本の桜が咲き始めました。今年は、いつもの年より早く咲いています。暖かい日が多いからです。東京では、もう桜が見られます。みんな、桜を見に行くのが楽しみです。",
-          "furigana": "にほんのさくらがさきはじめました。ことしは、いつものとしよりはやくさいています。あたたかいひがおおいからです。とうきょうでは、もうさくらがみられます。みんな、さくらをみにいくのがたのしみです。",
-          "zh": "日本的櫻花開始開了。今年比往年開得早。因為溫暖的日子很多。在東京，已經可以看到櫻花了。大家都很期待去賞櫻。",
-          "en": "Cherry blossoms in Japan have started to bloom. This year, they are blooming earlier than usual. This is because there have been many warm days. In Tokyo, you can already see cherry blossoms. Everyone is looking forward to going to see the cherry blossoms."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "桜",
-          "reading": "さくら",
-          "zh": "櫻花",
-          "en": "cherry blossom",
-          "pos": "noun",
-          "jlpt": "N5",
-          "example": {
-            "ja": "桜がとてもきれいです。",
-            "zh": "櫻花非常漂亮。"
-          }
-        },
-        {
-          "word": "開花",
-          "reading": "かいか",
-          "zh": "開花",
-          "en": "blooming, flowering",
-          "pos": "noun",
-          "jlpt": "N5",
-          "example": {
-            "ja": "桜の開花が始まりました。",
-            "zh": "櫻花開始開花了。"
-          }
-        },
-        {
-          "word": "早い",
-          "reading": "はやい",
-          "zh": "早的",
-          "en": "early, fast",
-          "pos": "i-adjective",
-          "jlpt": "N5",
-          "example": {
-            "ja": "今日は早く起きました。",
-            "zh": "我今天很早起床。"
-          }
-        },
-        {
-          "word": "暖かい",
-          "reading": "あたたかい",
-          "zh": "溫暖的",
-          "en": "warm",
-          "pos": "i-adjective",
-          "jlpt": "N5",
-          "example": {
-            "ja": "今日は暖かい日です。",
-            "zh": "今天是一個溫暖的日子。"
-          }
-        },
-        {
-          "word": "楽しみ",
-          "reading": "たのしみ",
-          "zh": "期待，樂趣",
-          "en": "enjoyment, pleasure, anticipation",
-          "pos": "noun",
-          "jlpt": "N5",
-          "example": {
-            "ja": "旅行が楽しみです。",
-            "zh": "我很期待旅行。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "～始めます",
-          "zh": "表示動作的開始",
-          "en": "indicates the start of an action (verb stem + 始めます)",
-          "example": {
-            "ja": "桜が咲き始めました。",
-            "zh": "櫻花開始開了。"
-          },
-          "note": "動詞ます形去ます後，加上「始めます」。"
-        },
-        {
-          "point": "～より",
-          "zh": "表示比較（比...更...）",
-          "en": "indicates comparison (more...than...)",
-          "example": {
-            "ja": "今年は去年より早いです。",
-            "zh": "今年比去年早。"
-          },
-          "note": "AはBよりCです。(A比B更C)"
-        },
-        {
-          "point": "～からです",
-          "zh": "表示原因或理由",
-          "en": "indicates reason or cause (because of...)",
-          "example": {
-            "ja": "暖かい日が多いからです。",
-            "zh": "因為溫暖的日子很多。"
-          },
-          "note": "句子的原因部分後接「からです」。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "「桜」の正しい読み方はどれですか？",
-            "zh": "「桜」的正確讀法是哪一個？"
-          },
-          "audioText": "",
-          "options": [
-            "さくら",
-            "はな",
-            "き",
-            "はる"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「桜」的讀法是「さくら」。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「blooming」という意味の日本語の単語は何ですか？",
-            "zh": "「blooming」的日語單字是什麼？"
-          },
-          "audioText": "",
-          "options": [
-            "開花",
-            "早い",
-            "暖かい",
-            "楽しみ"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「開花（かいか）」的意思是「blooming」。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "「日本の桜が（　　　）始めました。」かっこに正しい動詞を入れてください。",
-            "zh": "「日本的櫻花（　　　）了。」請在括號中填入正確的動詞。"
-          },
-          "audioText": "",
-          "options": [
-            "咲き",
-            "見る",
-            "行く",
-            "食べる"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "動詞「咲きます」的ます形去ます後接「始めました」表示「開始開了」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "今年は、いつもの年（　　）早く咲いています。",
-            "zh": "今年比往年開得早。"
-          },
-          "audioText": "",
-          "options": [
-            "に",
-            "で",
-            "より",
-            "と"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「～より」表示比較，意為「比...更...」。"
-          }
-        },
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "東京では、もう桜が見られます。",
-            "zh": "請聽錄音，並選擇正確的句子。"
-          },
-          "audioText": "とうきょうでは、もうさくらがみられます。",
-          "options": [
-            "東京では、もう桜が見られます。",
-            "東京では、まだ桜が見られません。",
-            "東京では、桜が咲きません。",
-            "東京では、桜はきれいです。"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "音檔內容為「東京では、もう桜が見られます。」意為「在東京，已經可以看到櫻花了。」"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "桜が咲き始めました。",
-          "furigana": "さくらがさきはじめました。",
-          "accept": [
-            "さくらがさきはじめました",
-            "桜が咲き始めました"
-          ],
-          "hint": "櫻花開始開了。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "桜を見るのが楽しみです。",
-          "furigana": "さくらをみるのがたのしみです。",
-          "zh": "我很期待賞櫻。",
-          "focus": "intonation",
-          "linking": "「見るのが」の「が」は弱く発音されることが多いです。"
-        }
-      ],
-      "id": "daily-2026-09-26-N5",
-      "date": "2026-09-26",
       "level": "N5"
     }
   ]
