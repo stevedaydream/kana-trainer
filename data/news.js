@@ -7,6 +7,245 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "あたらしいロボットがコーヒーをつくる",
+        "furigana": "あたらしいロボットがコーヒーをつくる",
+        "zh": "新機器人製作咖啡",
+        "en": "New Robot Makes Coffee"
+      },
+      "source": {
+        "title": "NHK NEWS WEB",
+        "publisher": "NHK",
+        "url": "https://www3.nhk.or.jp/news/",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "とうきょうの店に、あたらしいロボットがきました。",
+          "furigana": "とうきょうのみせに、あたらしいロボットがきました。",
+          "zh": "東京的店裡來了個新機器人。",
+          "en": "A new robot has arrived at a store in Tokyo."
+        },
+        {
+          "ja": "このロボットは、おいしいコーヒーをいれます。",
+          "furigana": "このロボットは、おいしいコーヒーをいれます。",
+          "zh": "這個機器人會沖泡好喝的咖啡。",
+          "en": "This robot brews delicious coffee."
+        },
+        {
+          "ja": "人は、テーブルでコーヒーをまちます。",
+          "furigana": "ひとさんは、テーブルでコーヒーをまちます。",
+          "zh": "人們在桌子旁等待咖啡。",
+          "en": "People wait for their coffee at the table."
+        },
+        {
+          "ja": "おきゃくさんは「とてもおいしいです」と話しました。",
+          "furigana": "おきゃくさんは「とてもおいしいです」とはなしました。",
+          "zh": "客人說：「非常好喝。」",
+          "en": "A customer said, 'It is very delicious.'"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "店",
+          "reading": "みせ",
+          "zh": "店、店家",
+          "en": "shop",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あの店はきれいです。",
+            "zh": "那家店很乾淨。"
+          }
+        },
+        {
+          "word": "来る",
+          "reading": "くる",
+          "zh": "來",
+          "en": "to come",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ともだちが来ました。",
+            "zh": "朋友來了。"
+          }
+        },
+        {
+          "word": "人",
+          "reading": "ひと",
+          "zh": "人",
+          "en": "person",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あの人は先生です。",
+            "zh": "那個人是老師。"
+          }
+        },
+        {
+          "word": "待つ",
+          "reading": "まつ",
+          "zh": "等待",
+          "en": "to wait",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ここで待ちます。",
+            "zh": "在這裡等待。"
+          }
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "zh": "說話",
+          "en": "to speak",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "日本語で話します。",
+            "zh": "用日語說話。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～が（主格助詞）",
+          "zh": "表示主題或動作的主體",
+          "en": "Indicates the subject of a sentence",
+          "example": {
+            "ja": "ロボットがきました。",
+            "zh": "機器人來了。"
+          },
+          "note": "用於介紹新資訊的主體。"
+        },
+        {
+          "point": "～に（場所助詞）",
+          "zh": "表示存在的場所",
+          "en": "Indicates location",
+          "example": {
+            "ja": "店にロボットがいます。",
+            "zh": "店裡有機器人。"
+          },
+          "note": "接在場所名詞後面。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "店にきたのは何ですか。",
+            "zh": "來到店裡的是什麼？"
+          },
+          "audioText": "店にきたのは何ですか。",
+          "options": [
+            "ロボット",
+            "いぬ",
+            "ねこ",
+            "くるま"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "文章提到「あたらしいロボットがきました」，所以是機器人。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「みせ」の漢字はどれですか。",
+            "zh": "「みせ」的漢字是哪一個？"
+          },
+          "audioText": "「みせ」の漢字はどれですか。",
+          "options": [
+            "店",
+            "本",
+            "車",
+            "駅"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "「みせ」寫作「店」。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "テーブル（　）コーヒーをまちます。",
+            "zh": "在桌子（　）等待咖啡。"
+          },
+          "audioText": "テーブルでコーヒーをまちます。",
+          "options": [
+            "で",
+            "を",
+            "は",
+            "が"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "表示進行動作的場所用「で」。"
+          }
+        },
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットは何をつくりますか。",
+            "zh": "機器人製作什麼？"
+          },
+          "audioText": "ロボットは何をつくりますか。",
+          "options": [
+            "コーヒー",
+            "おちゃ",
+            "ジュース",
+            "みず"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "文章第二句提到「このロボットは、おいしいコーヒーをいれます」。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「まつ」の意味はどれですか。",
+            "zh": "「まつ」的意思是哪一個？"
+          },
+          "audioText": "「まつ」の意味はどれですか。",
+          "options": [
+            "等待",
+            "說話",
+            "製作",
+            "來"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "「まつ」是「等待」的意思。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "このロボットはコーヒーをいれます。",
+          "furigana": "このロボットはコーヒーをいれます。",
+          "accept": [
+            "このロボットはコーヒーをいれます",
+            "このロボットは珈琲をいれます"
+          ],
+          "hint": "這個機器人會沖咖啡。"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "おきゃくさんは「とてもおいしいです」と話しました。",
+          "furigana": "おきゃくさんは「とてもおいしいです」とはなしました。",
+          "zh": "客人說：「非常好喝。」",
+          "focus": "intonation",
+          "linking": "「と」後面稍微停頓，引號內保持自然語調。"
+        }
+      ],
+      "id": "daily-2026-12-03-N5",
+      "date": "2026-12-03",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "新しいロボットがパンを売ります",
         "furigana": "あたらしいろぼっとがぱんをうります",
         "zh": "新型機器人賣麵包",
@@ -15018,287 +15257,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-09-29-N5",
       "date": "2026-09-29",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "猫が人気！犬も好き！",
-        "furigana": "ねこがにんき！いぬもすき！",
-        "zh": "貓咪很受歡迎！狗狗也喜歡！",
-        "en": "Cats are Popular! Dogs are also Liked!"
-      },
-      "source": {
-        "title": "全国の犬猫飼育状況調査",
-        "publisher": "一般社団法人ペットフード協会",
-        "url": "https://petfood.or.jp/topics/data/231221.html",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "日本にはたくさんのペットがいます。",
-          "furigana": "にほんにはたくさんのペットがいます。",
-          "zh": "日本有很多寵物。",
-          "en": "There are many pets in Japan."
-        },
-        {
-          "ja": "特に猫と犬が人気です。",
-          "furigana": "とくにねこといぬがにんきです。",
-          "zh": "特別是貓和狗很受歡迎。",
-          "en": "Cats and dogs are especially popular."
-        },
-        {
-          "ja": "2023年には、猫を飼っている人が少し増えました。",
-          "furigana": "にせんさんじゅうさんねんには、ねこをかっているひとがすこしふえました。",
-          "zh": "在2023年，養貓的人稍微增加了。",
-          "en": "In 2023, the number of people owning cats increased slightly."
-        },
-        {
-          "ja": "犬を飼っている人は少し減りました。",
-          "furigana": "いぬをかっているひとはすこしへりました。",
-          "zh": "養狗的人稍微減少了。",
-          "en": "The number of people owning dogs decreased slightly."
-        },
-        {
-          "ja": "でも、犬も猫も、家族のように大切にされています。",
-          "furigana": "でも、いぬもねこも、かぞくのようにたいせつにされています。",
-          "zh": "但是，狗狗和貓咪都被像家人一樣地珍視著。",
-          "en": "However, both dogs and cats are cherished like family."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "人気",
-          "reading": "にんき",
-          "zh": "受歡迎、人氣",
-          "en": "popular, popularity",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "この歌はとても人気があります。",
-            "zh": "這首歌很受歡迎。"
-          }
-        },
-        {
-          "word": "増える",
-          "reading": "ふえる",
-          "zh": "增加",
-          "en": "to increase",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "人数が増えました。",
-            "zh": "人數增加了。"
-          }
-        },
-        {
-          "word": "減る",
-          "reading": "へる",
-          "zh": "減少",
-          "en": "to decrease",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "お金が減りました。",
-            "zh": "錢減少了。"
-          }
-        },
-        {
-          "word": "飼う",
-          "reading": "かう",
-          "zh": "飼養",
-          "en": "to keep (a pet), to raise (an animal)",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "猫を飼っています。",
-            "zh": "我養了一隻貓。"
-          }
-        },
-        {
-          "word": "大切",
-          "reading": "たいせつ",
-          "zh": "重要、珍貴",
-          "en": "important, precious",
-          "pos": "形容動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "これは大切な本です。",
-            "zh": "這是一本重要的書。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜がいます / 〜があります",
-          "zh": "表示存在（人或動物用「います」，物品用「あります」）",
-          "en": "to exist, to be (used for animate beings and inanimate objects respectively)",
-          "example": {
-            "ja": "部屋に猫がいます。",
-            "zh": "房間裡有貓。"
-          },
-          "note": "「います」用於人或動物，「あります」用於非生物。"
-        },
-        {
-          "point": "〜を飼う",
-          "zh": "飼養（某物）",
-          "en": "to keep/raise (a pet)",
-          "example": {
-            "ja": "犬を飼っています。",
-            "zh": "我養了一隻狗。"
-          },
-          "note": "動詞「飼う」前用助詞「を」表示受詞。"
-        },
-        {
-          "point": "〜は〜です",
-          "zh": "表示「A是B」的基本句型",
-          "en": "A is B (basic sentence structure)",
-          "example": {
-            "ja": "これは猫です。",
-            "zh": "這是貓。"
-          },
-          "note": "「は」是主題助詞，「です」是判斷助動詞。"
-        },
-        {
-          "point": "〜のように",
-          "zh": "像〜一樣",
-          "en": "like, as if",
-          "example": {
-            "ja": "夢のように美しい。",
-            "zh": "像夢一樣美麗。"
-          },
-          "note": "用於比喻，表示相似或相同。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "「猫を飼っている人が少し増えました」の正しい読み方はどれですか？",
-            "zh": "「猫を飼っている人が少し増えました」的正確讀音是哪一個？"
-          },
-          "audioText": "",
-          "options": [
-            "ねこをかっているひとがすこしふえました",
-            "ねこをかっているひとがすこしへりました",
-            "ねこをかっているひとがすこしたすけました",
-            "ねこをかっているひとがすこしきえました"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「増えました」的讀音是「ふえました」。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「人気」の意味は何ですか？",
-            "zh": "「人気」的意思是什麼？"
-          },
-          "audioText": "",
-          "options": [
-            "美味しい",
-            "楽しい",
-            "受歡迎",
-            "難しい"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「人気（にんき）」的意思是「受歡迎、人氣」。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "空欄に正しい助詞を入れてください：日本___たくさんのペットがいます。",
-            "zh": "請在空格中填入正確的助詞：日本___有很多寵物。"
-          },
-          "audioText": "",
-          "options": [
-            "に",
-            "で",
-            "と",
-            "を"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "表示存在地點時，通常使用助詞「に」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "犬も猫も、家族の___大切にされています。",
-            "zh": "狗狗和貓咪都被___家人一樣地珍視著。"
-          },
-          "audioText": "",
-          "options": [
-            "に",
-            "で",
-            "ように",
-            "から"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「〜のように」表示「像〜一樣」。"
-          }
-        },
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "私は猫を飼っています。",
-            "zh": "請聽錄音並選擇正確的翻譯。"
-          },
-          "audioText": "わたしはねこをかっています。",
-          "options": [
-            "我養了一隻貓。",
-            "我有一隻貓。",
-            "我喜歡貓。",
-            "我正在尋找貓。"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「飼う（かう）」是飼養的意思，所以「猫を飼っています」是「我養了一隻貓」。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "日本にはたくさんのペットがいます。",
-          "furigana": "にほんにはたくさんのペットがいます。",
-          "accept": [
-            "にほんにはたくさんのペットがいます",
-            "日本にはたくさんのペットがいます"
-          ],
-          "hint": "日本有很多寵物。"
-        },
-        {
-          "ja": "猫と犬が人気です。",
-          "furigana": "ねこといぬがにんきです。",
-          "accept": [
-            "ねこといぬがにんきです",
-            "猫と犬が人気です"
-          ],
-          "hint": "貓和狗很受歡迎。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "私は犬が好きです。",
-          "furigana": "わたしはいぬがすきです。",
-          "zh": "我喜歡狗。",
-          "focus": "intonation",
-          "linking": ""
-        },
-        {
-          "ja": "猫を飼っていますか。",
-          "furigana": "ねこをかっていますか。",
-          "zh": "你養貓嗎？",
-          "focus": "pacing",
-          "linking": ""
-        }
-      ],
-      "id": "daily-2026-09-27-N5",
-      "date": "2026-09-27",
       "level": "N5"
     }
   ]
