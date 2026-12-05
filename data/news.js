@@ -7,6 +7,245 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "あたらしいロボットがパンをかいます",
+        "furigana": "あたらしいロボットがパンをかいます",
+        "zh": "新型機器人買麵包",
+        "en": "A new robot buys bread"
+      },
+      "source": {
+        "title": "NHK NEWS WEB (改寫)",
+        "publisher": "NHK",
+        "url": "https://www3.nhk.or.jp/news/",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "きょう、きょうとでロボットのテストがありました。",
+          "furigana": "きょう、きょうとでロボットのテストがありました。",
+          "zh": "今天在京都進行了機器人測試。",
+          "en": "Today, a robot test took place in Kyoto."
+        },
+        {
+          "ja": "ロボットがパンやさんへいきました。",
+          "furigana": "ロボットがパンやさんへいきました。",
+          "zh": "機器人去了麵包店。",
+          "en": "The robot went to a bakery."
+        },
+        {
+          "ja": "ひとりでパンをかいました。",
+          "furigana": "ひとりでパンをかいました。",
+          "zh": "它一個人買了麵包。",
+          "en": "It bought bread all by itself."
+        },
+        {
+          "ja": "みんなはとてもびっくりしました。",
+          "furigana": "みんなはとてもびっくりしました。",
+          "zh": "大家都非常吃驚。",
+          "en": "Everyone was very surprised."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ロボット",
+          "reading": "ろぼっと",
+          "zh": "機器人",
+          "en": "robot",
+          "pos": "名詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ロボットがパンをかいます。",
+            "zh": "機器人買麵包。"
+          }
+        },
+        {
+          "word": "パンや",
+          "reading": "ぱんや",
+          "zh": "麵包店",
+          "en": "bakery",
+          "pos": "名詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "パンやへいきます。",
+            "zh": "去麵包店。"
+          }
+        },
+        {
+          "word": "かう",
+          "reading": "かう",
+          "zh": "買",
+          "en": "to buy",
+          "pos": "動詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "パンをかいます。",
+            "zh": "買麵包。"
+          }
+        },
+        {
+          "word": "いく",
+          "reading": "いく",
+          "zh": "去",
+          "en": "to go",
+          "pos": "動詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "パンやへいきました。",
+            "zh": "去了麵包店。"
+          }
+        },
+        {
+          "word": "ひとりで",
+          "reading": "ひとりで",
+          "zh": "獨自",
+          "en": "alone",
+          "pos": "副詞",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ひとりでパンをかいました。",
+            "zh": "獨自買了麵包。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～へいきます",
+          "zh": "表示移動的方向「去～」",
+          "en": "indicates direction of movement 'go to'",
+          "example": {
+            "ja": "パンやへいきました。",
+            "zh": "去了麵包店。"
+          },
+          "note": "助詞「へ」讀作「え」。"
+        },
+        {
+          "point": "～で",
+          "zh": "表示動作發生的場所「在～」",
+          "en": "indicates location of an action 'at'",
+          "example": {
+            "ja": "きょうとでテストがありました。",
+            "zh": "在京都舉行了測試。"
+          },
+          "note": "用於動作場所時接在名詞後面。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットはどこへいきましたか。",
+            "zh": "機器人去了哪裡？"
+          },
+          "audioText": "",
+          "options": [
+            "パンや",
+            "スーパー",
+            "きょうと",
+            "いえ"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "根據內文「ロボットがパンやさんへいきました」，機器人去了麵包店。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「買う」のいみはどれですか。",
+            "zh": "「買」的意思是哪一個？"
+          },
+          "audioText": "",
+          "options": [
+            "去",
+            "買",
+            "吃",
+            "看"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「かう」是買的意思。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "きょうと（　）テストがありました。",
+            "zh": "京都（　）舉行了測試。"
+          },
+          "audioText": "",
+          "options": [
+            "へ",
+            "で",
+            "を",
+            "が"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "表示活動發生的場所用助詞「で」。"
+          }
+        },
+        {
+          "type": "listening",
+          "prompt": {
+            "ja": "きいてただしいこたえをえらんでください。",
+            "zh": "請聽語音選擇正確答案。"
+          },
+          "audioText": "ひとりでパンをかいました。",
+          "options": [
+            "ひとりでパンをかいました。",
+            "ふたりでパンをかいました。",
+            "ひとりでパンをあげました。",
+            "ひとりでジュースをかいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "語音說的是「ひとりでパンをかいました」（一個人買了麵包）。"
+          }
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "ja": "ロボットがパン（　）かいました。",
+            "zh": "機器人買了麵包（　）。"
+          },
+          "audioText": "",
+          "options": [
+            "を",
+            "で",
+            "へ",
+            "に"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "受詞「パン」後面接助詞「を」。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "ロボットがパンをかいました。",
+          "furigana": "ロボットがパンをかいました。",
+          "accept": [
+            "ロボットがパンをかいました。",
+            "ロボットがパンを買いました。"
+          ],
+          "hint": "機器人買了麵包。"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "ロボットがパンやさんへいきました。",
+          "furigana": "ロボットがパンやさんへいきました。",
+          "zh": "機器人去了麵包店。",
+          "focus": "intonation",
+          "linking": "パンやさんへ 的へ念作え"
+        }
+      ],
+      "id": "daily-2026-12-05-N5",
+      "date": "2026-12-05",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "あたらしいロボットがコーヒーをつくる",
         "furigana": "あたらしいロボットがコーヒーをつくる",
         "zh": "新機器人製作咖啡",
@@ -14980,283 +15219,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-10-01-N5",
       "date": "2026-10-01",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "桜の開花、今年は早い！",
-        "furigana": "さくらのかいか、ことしははやい！",
-        "zh": "櫻花開了，今年特別早！",
-        "en": "Cherry Blossoms Bloom Early This Year!"
-      },
-      "source": {
-        "title": "今年の桜、東京で早く開花 気象庁が発表",
-        "publisher": "NHKニュース",
-        "url": "https://www3.nhk.or.jp/news/html/20240329/k10014406231000.html",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "東京で、桜の花が咲きました。",
-          "furigana": "とうきょうで、さくらのはながさきました。",
-          "zh": "在東京，櫻花開了。",
-          "en": "Cherry blossoms bloomed in Tokyo."
-        },
-        {
-          "ja": "これは、去年より５日早いです。",
-          "furigana": "これは、きょねんよりいつかはやいです。",
-          "zh": "這比去年早了五天。",
-          "en": "This is five days earlier than last year."
-        },
-        {
-          "ja": "そして、いつもより６日早いです。",
-          "furigana": "そして、いつもよりむいかはやいです。",
-          "zh": "而且，這比往年早了六天。",
-          "en": "And it is six days earlier than usual."
-        },
-        {
-          "ja": "３月は、暖かい日が多くありました。",
-          "furigana": "さんがつは、あたたかいひがおおくありました。",
-          "zh": "三月有很多溫暖的日子。",
-          "en": "There were many warm days in March."
-        },
-        {
-          "ja": "それで、花が早く咲いたと思います。",
-          "furigana": "それで、はながはやくさいたとおもいます。",
-          "zh": "因此，我認為花開得比較早。",
-          "en": "Because of that, I think the flowers bloomed early."
-        },
-        {
-          "ja": "これから、日本中で桜が見られます。",
-          "furigana": "これから、にほんじゅうでさくらがみられます。",
-          "zh": "從現在開始，日本各地都能看到櫻花。",
-          "en": "From now on, cherry blossoms can be seen all over Japan."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "桜",
-          "reading": "さくら",
-          "zh": "櫻花",
-          "en": "cherry blossom",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "桜が綺麗です。",
-            "zh": "櫻花很漂亮。"
-          }
-        },
-        {
-          "word": "開花",
-          "reading": "かいか",
-          "zh": "開花",
-          "en": "blooming",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "桜の開花はいつですか。",
-            "zh": "櫻花什麼時候開？"
-          }
-        },
-        {
-          "word": "早い",
-          "reading": "はやい",
-          "zh": "早的",
-          "en": "early, fast",
-          "pos": "い形容詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "朝早く起きます。",
-            "zh": "我早上起得很早。"
-          }
-        },
-        {
-          "word": "去年",
-          "reading": "きょねん",
-          "zh": "去年",
-          "en": "last year",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "去年、日本へ行きました。",
-            "zh": "我去年去了日本。"
-          }
-        },
-        {
-          "word": "暖かい",
-          "reading": "あたたかい",
-          "zh": "溫暖的",
-          "en": "warm",
-          "pos": "い形容詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "今日は暖かいですね。",
-            "zh": "今天很溫暖呢。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜より",
-          "zh": "比〜",
-          "en": "than ~",
-          "example": {
-            "ja": "これは、去年より５日早いです。",
-            "zh": "這比去年早了五天。"
-          },
-          "note": "用於比較兩者，表示「A比B...」。"
-        },
-        {
-          "point": "〜と思います",
-          "zh": "我想〜",
-          "en": "I think ~",
-          "example": {
-            "ja": "花が早く咲いたと思います。",
-            "zh": "我認為花開得比較早。"
-          },
-          "note": "表示說話者的想法或推測。"
-        },
-        {
-          "point": "〜が多くあります",
-          "zh": "有很多〜",
-          "en": "there are many ~",
-          "example": {
-            "ja": "暖かい日が多くありました。",
-            "zh": "有很多溫暖的日子。"
-          },
-          "note": "表示某事物數量很多，通常用於不可數名詞或抽象概念。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "「桜」の読み方はどれですか？",
-            "zh": "「桜」的讀音是哪個？"
-          },
-          "audioText": "",
-          "options": [
-            "さくら",
-            "はな",
-            "き",
-            "さく"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「桜」的日語讀音是「さくら」。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「去年」の反対の意味の言葉は何ですか？",
-            "zh": "「去年」的反義詞是什麼？"
-          },
-          "audioText": "",
-          "options": [
-            "今日",
-            "明日",
-            "今年",
-            "先月"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「去年」(きょねん) 是去年，反義詞是「今年」(ことし)，今年。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "「これは、去年＿＿５日早いです。」に当てはまる言葉を選びなさい。",
-            "zh": "請選擇填入「これは、去年＿＿５日早いです。」的詞語。"
-          },
-          "audioText": "",
-          "options": [
-            "が",
-            "より",
-            "で",
-            "と"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "「〜より」用於比較，表示「比〜」。"
-          }
-        },
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "「東京で、桜の花が咲きました。」の正しい意味は何ですか？",
-            "zh": "「東京で、桜の花が咲きました。」的正確意思是什麼？"
-          },
-          "audioText": "東京で、桜の花が咲きました。",
-          "options": [
-            "Cherry blossoms bloomed in Tokyo.",
-            "Tokyo is a city of cherry blossoms.",
-            "I saw cherry blossoms in Tokyo.",
-            "Cherry blossoms are beautiful in Tokyo."
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「咲きました」是「開花」的意思，所以整句是「在東京，櫻花開了」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "３月は、＿＿＿＿日が多くありました。",
-            "zh": "三月有很多＿＿＿＿的日子。"
-          },
-          "audioText": "",
-          "options": [
-            "寒い",
-            "涼しい",
-            "暑い",
-            "暖かい"
-          ],
-          "answer": 3,
-          "explain": {
-            "zh": "文章中提到「それで、花が早く咲いたと思います。」，花會提早開通常是因為天氣溫暖，所以應填入「暖かい」。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "東京で桜が咲きました。",
-          "furigana": "とうきょうでさくらがさきました。",
-          "accept": [
-            "とうきょうでさくらがさきました",
-            "東京で桜が咲きました"
-          ],
-          "hint": "櫻花在東京開了。"
-        },
-        {
-          "ja": "去年より早いです。",
-          "furigana": "きょねんよりはやいです。",
-          "accept": [
-            "きょねんよりはやいです",
-            "去年より早いです"
-          ],
-          "hint": "比去年早。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "今年の桜は早いですね。",
-          "furigana": "ことしのさくらははやいですね。",
-          "zh": "今年的櫻花開得真早呢。",
-          "focus": "intonation",
-          "linking": "ことしのさくらはやいですね (「は」弱化)"
-        },
-        {
-          "ja": "暖かい日が多いです。",
-          "furigana": "あたたかいひがおおいです。",
-          "zh": "溫暖的日子很多。",
-          "focus": "pacing",
-          "linking": ""
-        }
-      ],
-      "id": "daily-2026-09-29-N5",
-      "date": "2026-09-29",
       "level": "N5"
     }
   ]
