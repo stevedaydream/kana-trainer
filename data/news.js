@@ -7,6 +7,245 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "あたらしいロボットがパンをかいます",
+        "furigana": "あたらしいロボットがパンをかいます",
+        "zh": "新型機器人買麵包",
+        "en": "A new robot buys bread"
+      },
+      "source": {
+        "title": "NHK NEWS WEB",
+        "publisher": "NHK",
+        "url": "https://www3.nhk.or.jp/news/",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "きょう、東京の店でロボットがパンをかいました。",
+          "furigana": "きょう、とうきょうのてでロボットがパンをかいました。",
+          "zh": "今天，在東京的店裡機器人買了麵包。",
+          "en": "Today, a robot bought bread at a store in Tokyo."
+        },
+        {
+          "ja": "ロボットはカメラで道をみます。",
+          "furigana": "ロボットはカメラでみちをみます。",
+          "zh": "機器人用相機看路。",
+          "en": "The robot looks at the road with a camera."
+        },
+        {
+          "ja": "ひとにぶつかりませんから、安全です。",
+          "furigana": "ひとにぶつかりませんから、あんぜんです。",
+          "zh": "因為不會撞到人，所以很安全。",
+          "en": "It is safe because it does not bump into people."
+        },
+        {
+          "ja": "みんなは笑顔でロボットをみました。",
+          "furigana": "みんなはえがおでロボットをみました。",
+          "zh": "大家都帶著笑容看著機器人。",
+          "en": "Everyone looked at the robot with a smile."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ロボット",
+          "reading": "ロボット",
+          "zh": "機器人",
+          "en": "robot",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ロボットがパンをかいました。",
+            "zh": "機器人買了麵包。"
+          }
+        },
+        {
+          "word": "パン",
+          "reading": "パン",
+          "zh": "麵包",
+          "en": "bread",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あさごはんにパンをたべます。",
+            "zh": "早餐吃麵包。"
+          }
+        },
+        {
+          "word": "みる",
+          "reading": "みる",
+          "zh": "看",
+          "en": "to see / watch",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "カメラで道をみます。",
+            "zh": "用相機看路。"
+          }
+        },
+        {
+          "word": "安全",
+          "reading": "あんぜん",
+          "zh": "安全",
+          "en": "safe",
+          "pos": "na-adjective",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ここは安全です。",
+            "zh": "這裡很安全。"
+          }
+        },
+        {
+          "word": "笑顔",
+          "reading": "えがお",
+          "zh": "笑容",
+          "en": "smile",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "みんなは笑顔です。",
+            "zh": "大家都帶著笑容。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "〜で（工具、手段）",
+          "zh": "表示做某事的工具或手段，相當於中文的「用……」。",
+          "en": "Indicates the tool or means used to do something.",
+          "example": {
+            "ja": "カメラで道をみます。",
+            "zh": "用相機看路。"
+          },
+          "note": "名詞 ＋ で"
+        },
+        {
+          "point": "〜から（原因、理由）",
+          "zh": "表示原因或理由，相當於中文的「因為……」。",
+          "en": "Indicates reason or cause, meaning 'because'.",
+          "example": {
+            "ja": "ひとにぶつかりませんから、安全です。",
+            "zh": "因為不會撞到人，所以很安全。"
+          },
+          "note": "句子（普通形/禮貌形）＋ から"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットは何をかいましたか。",
+            "zh": "機器人買了什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "パン",
+            "みず",
+            "ほん",
+            "カメラ"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "文章中提到「ロボットがパンをかいました」，所以答案是麵包（パン）。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「あんぜん」の漢字はどれですか。",
+            "zh": "「あんぜん」的漢字是什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "安全",
+            "安定",
+            "安心",
+            "案内"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "「あんぜん」寫作漢字「安全」。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "カメラ（　）道をみます。",
+            "zh": "相機（　）看路。"
+          },
+          "audioText": "",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "は"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "表示使用工具「相機」，應用助詞「で」。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "安全ですから、ひとにぶつかり（　）。",
+            "zh": "因為很安全，所以不會撞到人。"
+          },
+          "audioText": "",
+          "options": [
+            "ません",
+            "ます",
+            "ました",
+            "ませんでしたが"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "否定形式且為現在/未來式，用「ません」。"
+          }
+        },
+        {
+          "type": "listening",
+          "prompt": {
+            "ja": "音声を聞いて、正しいものを選んでください。",
+            "zh": "請聽語音，選出正確的選項。"
+          },
+          "audioText": "みんなは笑顔でロボットをみました。",
+          "options": [
+            "みんなは笑顔でロボットをみました。",
+            "みんなは泣いてロボットをみました。",
+            "ロボットは笑顔でパンをかいました。",
+            "カメラで写真をとりませんでした。"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "語音內容為「大家帶著笑容看著機器人」。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "きょう、東京の店でロボットがパンをかいました。",
+          "furigana": "きょう、とうきょうのてでロボットがパンをかいました。",
+          "accept": [
+            "きょう、東京の店でロボットがパンをかいました。",
+            "きょう、とうきょうのみせでロボットがパンをかいました。"
+          ],
+          "hint": "提示：今天、在東京的店裡、機器人、買麵包"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "ひとにぶつかりませんから、安全です。",
+          "furigana": "ひとにぶつかりませんから、あんぜんです。",
+          "zh": "因為不會撞到人，所以很安全。",
+          "focus": "pacing",
+          "linking": "「ませんから」的「ん」與「か」要自然連接，注意逗號處（、）的短暫停頓。"
+        }
+      ],
+      "id": "daily-2026-12-10-N5",
+      "date": "2026-12-10",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "あたらしいロボットがパンをうる",
         "furigana": "あたらしいロボットがパンをうる",
         "zh": "新機器人賣麵包",
@@ -14937,249 +15176,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-10-07-N5",
       "date": "2026-10-07",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "猫が好きな場所",
-        "furigana": "ねこがすきなばしょ",
-        "zh": "貓咪喜歡的地方",
-        "en": "Cats' Favorite Places"
-      },
-      "source": {
-        "title": "猫の行動に関する研究",
-        "publisher": "ペット関連ウェブサイト",
-        "url": "https://example.com/cat-behavior-study",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "猫は狭い場所が好きです。箱の中や、家具の下によくいます。高い場所も好きです。例えば、棚の上です。そこから周りを見ます。暖かい場所も好きです。日当たりの良い窓のそばや、暖房器具の近くで寝ます。猫は安心できる場所を探しています。",
-          "furigana": "ねこはせまいばしょがすきです。はこのなかや、かぐのしたによくいます。たかいばしょもすきです。たとえば、たなのうえです。そこからまわりをみます。あたたかいばしょもすきです。ひあたりのよいまどのそばや、だんぼうきぐのちかくでねます。ねこはあんしんできるばしょをさがしています。",
-          "zh": "貓咪喜歡狹窄的地方。牠們經常在箱子裡或家具下面。牠們也喜歡高處。例如，在架子上。從那裡牠們會觀察周圍。貓咪也喜歡溫暖的地方。牠們會在陽光充足的窗邊或暖氣設備附近睡覺。貓咪正在尋找讓牠們感到安心的地方。",
-          "en": "Cats like narrow places. They are often inside boxes or under furniture. They also like high places. For example, on shelves. From there, they look around. Cats also like warm places. They sleep near sunny windows or heating devices. Cats are looking for places where they feel safe."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "狭い",
-          "reading": "せまい",
-          "zh": "狹窄的",
-          "en": "narrow, small",
-          "pos": "い形容詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "この部屋は狭いです。",
-            "zh": "這間房間很狹窄。"
-          }
-        },
-        {
-          "word": "場所",
-          "reading": "ばしょ",
-          "zh": "地方",
-          "en": "place, location",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "好きな場所はどこですか。",
-            "zh": "你喜歡的地方在哪裡？"
-          }
-        },
-        {
-          "word": "箱",
-          "reading": "はこ",
-          "zh": "箱子",
-          "en": "box",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "この箱は小さいです。",
-            "zh": "這個箱子很小。"
-          }
-        },
-        {
-          "word": "家具",
-          "reading": "かぐ",
-          "zh": "家具",
-          "en": "furniture",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "新しい家具を買いました。",
-            "zh": "我買了新家具。"
-          }
-        },
-        {
-          "word": "暖かい",
-          "reading": "あたたかい",
-          "zh": "溫暖的",
-          "en": "warm",
-          "pos": "い形容詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "今日は暖かいです。",
-            "zh": "今天很溫暖。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜が好きです",
-          "zh": "喜歡〜",
-          "en": "like ~",
-          "example": {
-            "ja": "私は猫が好きです。",
-            "zh": "我喜歡貓。"
-          },
-          "note": "用助詞「が」表示喜歡的對象。"
-        },
-        {
-          "point": "〜によくいます",
-          "zh": "經常在〜",
-          "en": "often in/at ~",
-          "example": {
-            "ja": "猫は箱の中によくいます。",
-            "zh": "貓咪經常在箱子裡。"
-          },
-          "note": "「よく」表示頻繁，助詞「に」表示地點。"
-        },
-        {
-          "point": "〜や、〜",
-          "zh": "〜和〜等等",
-          "en": "~ and ~, among others",
-          "example": {
-            "ja": "りんごや、みかんが好きです。",
-            "zh": "我喜歡蘋果、橘子等等。"
-          },
-          "note": "用於列舉多個事物中的一部分。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "猫はどんな場所が好きですか。",
-            "zh": "貓咪喜歡什麼樣的地方？"
-          },
-          "options": [
-            "広くて寒い場所",
-            "狭くて高い場所",
-            "暗くて静かな場所",
-            "水がたくさんある場所"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "根據文章，貓咪喜歡狹窄和高的地方。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「箱」の読み方はどれですか。",
-            "zh": "「箱」的讀音是哪個？"
-          },
-          "options": [
-            "はこ",
-            "ばこ",
-            "かご",
-            "わこ"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「箱」的讀音是「はこ」。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "猫は（　　）場所が好きです。",
-            "zh": "貓咪喜歡（　　）的地方。"
-          },
-          "options": [
-            "広い",
-            "大きい",
-            "狭い",
-            "長い"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "文章提到貓咪喜歡「狭い場所」（狹窄的地方）。"
-          }
-        },
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "猫は箱の中によくいます。",
-            "zh": "貓咪經常在箱子裡。"
-          },
-          "audioText": "猫は箱の中によくいます。",
-          "options": [
-            "Cats are often in boxes.",
-            "Cats sometimes go into boxes.",
-            "Cats dislike boxes.",
-            "Cats play with boxes."
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「よくいます」表示「經常在」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "猫は、日当たりの良い窓の（　　）で寝ます。",
-            "zh": "貓咪會在陽光充足的窗戶（　　）睡覺。"
-          },
-          "options": [
-            "中",
-            "上",
-            "そば",
-            "下"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "文章提到「窓のそば」（窗邊）。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "猫は狭い場所が好きです。",
-          "furigana": "ねこはせまいばしょがすきです。",
-          "accept": [
-            "ねこはせまいばしょがすきです",
-            "猫は狭い場所が好きです"
-          ],
-          "hint": "貓咪喜歡狹窄的地方。"
-        },
-        {
-          "ja": "高い場所も好きです。",
-          "furigana": "たかいばしょもすきです。",
-          "accept": [
-            "たかいばしょもすきです",
-            "高い場所も好きです"
-          ],
-          "hint": "也喜歡高處。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "猫は箱の中によくいます。",
-          "furigana": "ねこははこのなかによくいます。",
-          "zh": "貓咪經常在箱子裡。",
-          "focus": "intonation",
-          "linking": "「箱の中」は「はこんのなか」のように聞こえることがあります。"
-        },
-        {
-          "ja": "暖かい場所も好きです。",
-          "furigana": "あたたかいばしょもすきです。",
-          "zh": "也喜歡溫暖的地方。",
-          "focus": "pacing",
-          "linking": "「暖かい」と「場所」を自然につなげて発音しましょう。"
-        }
-      ],
-      "id": "daily-2026-10-06-N5",
-      "date": "2026-10-06",
       "level": "N5"
     }
   ]
