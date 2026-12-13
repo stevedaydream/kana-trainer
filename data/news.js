@@ -7,6 +7,245 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "あたらしいロボットがパンをうる",
+        "furigana": "あたらしいロボットがパンをうる",
+        "zh": "新機器人賣麵包",
+        "en": "New robot sells bread"
+      },
+      "source": {
+        "title": "東京都内でのパン屋ロボット導入ニュース",
+        "publisher": "NHK NEWS WEB",
+        "url": "https://www3.nhk.or.jp/news/",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "とうきょうのまちに、あたらしいロボットがきました。",
+          "furigana": "とうきょうのまちに、あたらしいロボットがきました。",
+          "zh": "東京的街道上來了新機器人。",
+          "en": "A new robot has arrived in the city of Tokyo."
+        },
+        {
+          "ja": "このロボットは、おいしいパンを売ります。",
+          "furigana": "このロボットは、おいしいパンをうります。",
+          "zh": "這個機器人會賣好吃的麵包。",
+          "en": "This robot sells delicious bread."
+        },
+        {
+          "ja": "ひとびとはてんきがいいひに、そとでパンをかいます。",
+          "furigana": "ひとびとはてんきがいいひに、そとでパンをかいます。",
+          "zh": "人們在天氣好的日子裡，在戶外買麵包。",
+          "en": "People buy bread outside on sunny days."
+        },
+        {
+          "ja": "みんな、とてもうれしそうです。",
+          "furigana": "みんな、とてもうれしそうです。",
+          "zh": "大家都看起來很高興。",
+          "en": "Everyone looks very happy."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ロボット",
+          "reading": "ロボット",
+          "zh": "機器人",
+          "en": "robot",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あたらしいロボットがきました。",
+            "zh": "新機器人來了。"
+          }
+        },
+        {
+          "word": "売る",
+          "reading": "うる",
+          "zh": "賣",
+          "en": "to sell",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "パンを売ります。",
+            "zh": "賣麵包。"
+          }
+        },
+        {
+          "word": "パン",
+          "reading": "パン",
+          "zh": "麵包",
+          "en": "bread",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "おいしいパンを食べます。",
+            "zh": "吃好吃的麵包。"
+          }
+        },
+        {
+          "word": "天気",
+          "reading": "てんき",
+          "zh": "天氣",
+          "en": "weather",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "きょうは天気がいいです。",
+            "zh": "今天天氣很好。"
+          }
+        },
+        {
+          "word": "買う",
+          "reading": "かう",
+          "zh": "買",
+          "en": "to buy",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "そとでパンを買います。",
+            "zh": "在外面買麵包。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "〜に (表示目的地/場所)",
+          "zh": "表示人或物到達的場所或方向。",
+          "en": "Indicates direction or destination.",
+          "example": {
+            "ja": "まちにロボットがきました。",
+            "zh": "機器人來到了城鎮。"
+          },
+          "note": "常用於移動動詞（来る、行く）的前面。"
+        },
+        {
+          "point": "〜を (受詞)",
+          "zh": "標示動作的直接受詞。",
+          "en": "Indicates the direct object of a verb.",
+          "example": {
+            "ja": "パンを売ります。",
+            "zh": "賣麵包。"
+          },
+          "note": "「を」讀作「o」。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットはなにを売りますか。",
+            "zh": "機器人賣什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "みず",
+            "パン",
+            "本",
+            "りんご"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "文章中提到「このロボットは、おいしいパンを売ります。」（這個機器人會賣好吃的麵包。）"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「うる」の漢字はどれですか。",
+            "zh": "「うる」的漢字是哪一個？"
+          },
+          "audioText": "",
+          "options": [
+            "買う",
+            "売る",
+            "食べる",
+            "来る"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「売る」是賣的意思，「買う」是買的意思。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "パン（　）買います。",
+            "zh": "填入正確的助詞：買麵包。"
+          },
+          "audioText": "",
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「買う」是及物動詞，前面用「を」表示受詞。"
+          }
+        },
+        {
+          "type": "listening",
+          "prompt": {
+            "ja": "音声を聞いて、正しいものを選んでください。",
+            "zh": "請聽音檔並選擇正確的選項。"
+          },
+          "audioText": "みんな、とてもうれしそうです。",
+          "options": [
+            "みんな、とてもかなしそうです。",
+            "みんな、とてもうれしそうです。",
+            "みんな、あまりおいしくないです。",
+            "みんな、パンを買いません。"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "原文最後一句為「みんな、とてもうれしそうです。」"
+          }
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "ja": "とうきょうのまちに、あたらしいロボットが（　）。",
+            "zh": "東京的街道上，來了新機器人。"
+          },
+          "audioText": "",
+          "options": [
+            "いきました",
+            "きました",
+            "みました",
+            "よみました"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "主語是機器人來到這裡，因此用「きました」（來）。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "とうきょうのまちにロボットがきました。",
+          "furigana": "とうきょうのまちにロボットがきました。",
+          "accept": [
+            "東京のまちにロボットがきました。",
+            "とうきょうのまちにロボットがきました。"
+          ],
+          "hint": "東京 / 機器人 / 來了"
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "このロボットは、おいしいパンを売ります。",
+          "furigana": "このロボットは、おいしいパンをうります。",
+          "zh": "這個機器人會賣好吃的麵包。",
+          "focus": "pacing",
+          "linking": "逗號（、）處請稍微停頓換氣。"
+        }
+      ],
+      "id": "daily-2026-12-13-N5",
+      "date": "2026-12-13",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "あたらしいロボットがパンををつくります",
         "furigana": "あたらしいろぼっとがぱんをつくります",
         "zh": "新機器人製作麵包",
@@ -14955,233 +15194,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-10-09-N5",
       "date": "2026-10-09",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "桜が咲きました！",
-        "furigana": "さくらがさきました！",
-        "zh": "櫻花開了！",
-        "en": "Cherry Blossoms Bloomed!"
-      },
-      "source": {
-        "title": "日本各地で桜が開花、東京は平年より早い開花",
-        "publisher": "NHKニュース",
-        "url": "https://www3.nhk.or.jp/news/html/20240329/k10014406181000.html",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "日本で桜が咲きました。東京でも桜が見られます。今年は早く桜が咲きました。みんなで桜を見に行きましょう。",
-          "furigana": "にほんでさくらがさきました。とうきょうでもさくらがみられます。ことしははやくさくらがさきました。みんなでさくらをみにいきましょう。",
-          "zh": "日本的櫻花開了。在東京也能看到櫻花。今年的櫻花開得比較早。大家一起去看櫻花吧。",
-          "en": "Cherry blossoms have bloomed in Japan. You can see cherry blossoms in Tokyo too. This year, the cherry blossoms bloomed early. Let's all go see the cherry blossoms."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "桜",
-          "reading": "さくら",
-          "zh": "櫻花",
-          "en": "cherry blossom",
-          "pos": "名詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "桜がきれいです。",
-            "zh": "櫻花很漂亮。"
-          }
-        },
-        {
-          "word": "咲きます",
-          "reading": "さきます",
-          "zh": "開花",
-          "en": "to bloom",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "花が咲きます。",
-            "zh": "花開了。"
-          }
-        },
-        {
-          "word": "見ます",
-          "reading": "みます",
-          "zh": "看",
-          "en": "to see, to look",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "テレビを見ます。",
-            "zh": "看電視。"
-          }
-        },
-        {
-          "word": "行きます",
-          "reading": "いきます",
-          "zh": "去",
-          "en": "to go",
-          "pos": "動詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "学校に行きます。",
-            "zh": "去學校。"
-          }
-        },
-        {
-          "word": "早いです",
-          "reading": "はやいです",
-          "zh": "早的",
-          "en": "early, fast",
-          "pos": "い形容詞",
-          "jlpt": "N5",
-          "example": {
-            "ja": "朝ごはんは早いです。",
-            "zh": "早餐很早。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜ます / 〜ました",
-          "zh": "動詞禮貌形（現在/過去）",
-          "en": "Polite form of verbs (present/past)",
-          "example": {
-            "ja": "桜が咲きました。",
-            "zh": "櫻花開了。"
-          },
-          "note": "動詞的禮貌形，-ます表示現在或未來，-ました表示過去。"
-        },
-        {
-          "point": "〜に 行きます",
-          "zh": "去（某地/做某事）",
-          "en": "Go to (a place / to do something)",
-          "example": {
-            "ja": "桜を見に行きます。",
-            "zh": "去看櫻花。"
-          },
-          "note": "表示去某地或為了某目的而去。動詞後面加 -に 行きます，動詞要變成ます形去掉ます。"
-        },
-        {
-          "point": "〜で",
-          "zh": "在（地點）",
-          "en": "at, in (location)",
-          "example": {
-            "ja": "東京で桜が見られます。",
-            "zh": "在東京能看到櫻花。"
-          },
-          "note": "助詞「で」表示動作發生的地點。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "桜が咲きました。",
-            "zh": "請聽並選出正確的日語句子。"
-          },
-          "audioText": "桜が咲きました。",
-          "options": [
-            "桜が咲きました。",
-            "花が咲きました。",
-            "桜を見ました。",
-            "桜が好きです。"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "音頻說的是「桜が咲きました。」，與選項A一致。"
-          }
-        },
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "今年の桜は（　　　）咲きました。",
-            "zh": "請選擇最適合括號的詞。"
-          },
-          "options": [
-            "遅く",
-            "早く",
-            "楽しく",
-            "高く"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "根據文章，今年的櫻花開得比較早，所以「早く」是正確的。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「桜」の読み方はどれですか。",
-            "zh": "「桜」的讀音是哪個？"
-          },
-          "options": [
-            "はな",
-            "さくら",
-            "き",
-            "みち"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "「桜」的讀音是「さくら」。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "「桜を（　　　）に行きましょう。」",
-            "zh": "請選擇正確的動詞形式填入括號。"
-          },
-          "options": [
-            "見ます",
-            "見て",
-            "見",
-            "見る"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "表示目的的「〜に行きます」前面接動詞的ます形去ます，所以「見ます」去掉「ます」變成「見」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "日本（　）桜が咲きました。",
-            "zh": "請選擇最適合括號的助詞。"
-          },
-          "options": [
-            "に",
-            "で",
-            "が",
-            "を"
-          ],
-          "answer": 0,
-          "explain": {
-            "zh": "「〜に」在這裡表示地點，相當於「在...」。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "東京でも桜が見られます。",
-          "furigana": "とうきょうでもさくらがみられます。",
-          "accept": [
-            "とうきょうでもさくらがみられます",
-            "東京でも桜が見られます"
-          ],
-          "hint": "在東京也能看到櫻花。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "みんなで桜を見に行きましょう。",
-          "furigana": "みんなでさくらをみにいきましょう。",
-          "zh": "大家一起去看櫻花吧。",
-          "focus": "intonation",
-          "linking": "みんなで(minnade) 桜を(sakurao) 見に(mini) 行きましょう(ikimashou)"
-        }
-      ],
-      "id": "daily-2026-10-08-N5",
-      "date": "2026-10-08",
       "level": "N5"
     }
   ]
