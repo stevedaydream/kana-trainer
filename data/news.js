@@ -7,6 +7,239 @@ window.KANA_NEWS = {
   "packs": [
     {
       "title": {
+        "ja": "あたらしいロボットがパンをうる",
+        "furigana": "あたらしいロボットがパンをうる",
+        "zh": "新機器人賣麵包",
+        "en": "New robot sells bread"
+      },
+      "source": {
+        "title": "日本經濟新聞報導",
+        "publisher": "日本經濟新聞",
+        "url": "https://www.nikkei.com",
+        "note": "原創、分級改寫之摘要，非重製原文。"
+      },
+      "summary": [
+        {
+          "ja": "えきのちかくに、パンをうるロボットがきました。",
+          "furigana": "えきのちかくに、パンをうるロボットがきました。",
+          "zh": "車站附近來了一個賣麵包的機器人。",
+          "en": "A bread-selling robot has arrived near the station."
+        },
+        {
+          "ja": "このロボットは、じぶんでおいしいパンをつくります。",
+          "furigana": "このロボットは、じぶんでおいしいパンをつくります。",
+          "zh": "這個機器人自己製作好吃的麵包。",
+          "en": "This robot makes delicious bread by itself."
+        },
+        {
+          "ja": "ひとびとは、えがおでパンをかいます。",
+          "furigana": "ひとびとは、えがおでパンをかいます。",
+          "zh": "人們帶著笑容買麵包。",
+          "en": "People buy bread with a smile."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ロボット",
+          "reading": "ろぼっと",
+          "zh": "機器人",
+          "en": "robot",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "これはロボットです。",
+            "zh": "這是機器人。"
+          }
+        },
+        {
+          "word": "パン",
+          "reading": "ぱん",
+          "zh": "麵包",
+          "en": "bread",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "あさごはんにパンをたべます。",
+            "zh": "早餐吃麵包。"
+          }
+        },
+        {
+          "word": "うる",
+          "reading": "うる",
+          "zh": "賣",
+          "en": "to sell",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "ここでパンをうります。",
+            "zh": "在這裡賣麵包。"
+          }
+        },
+        {
+          "word": "つくる",
+          "reading": "つくる",
+          "zh": "製作",
+          "en": "to make",
+          "pos": "verb",
+          "jlpt": "N5",
+          "example": {
+            "ja": "パンをつくります。",
+            "zh": "製作麵包。"
+          }
+        },
+        {
+          "word": "えがお",
+          "reading": "えがお",
+          "zh": "笑臉",
+          "en": "smiling face",
+          "pos": "noun",
+          "jlpt": "N5",
+          "example": {
+            "ja": "みんなえがおです。",
+            "zh": "大家都帶著笑臉。"
+          }
+        }
+      ],
+      "grammar": [
+        {
+          "point": "～に",
+          "zh": "表示存在的場所或移動的方向",
+          "en": "Indicates location or direction",
+          "example": {
+            "ja": "えきにロボットがきました。",
+            "zh": "機器人來到了車站。"
+          },
+          "note": "常用於人或物品的移動到達點。"
+        },
+        {
+          "point": "～を",
+          "zh": "標示動作的受詞（直接受詞）",
+          "en": "Marks the direct object of a verb",
+          "example": {
+            "ja": "パンをかいます。",
+            "zh": "買麵包。"
+          },
+          "note": "接在受詞後面，提示動作的對象。"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "えきのちかくに、なにがきましたか。",
+            "zh": "車站附近來了什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "ロボット",
+            "くるま",
+            "ねこ",
+            "いぬ"
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "根據文章，車站附近來了一個機器人。"
+          }
+        },
+        {
+          "type": "vocab",
+          "prompt": {
+            "ja": "「うる」の意味は何ですか。",
+            "zh": "「うる」的意思是什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "買",
+            "賣",
+            "吃",
+            "做"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「うる」是「賣」的意思。"
+          }
+        },
+        {
+          "type": "grammar",
+          "prompt": {
+            "ja": "パン＿＿かいます。（請填入正確的助詞）",
+            "zh": "買麵包。"
+          },
+          "audioText": "",
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "「かう」（買）是他動詞，前面用「を」標示受詞。"
+          }
+        },
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ロボットはなにをつくりますか。",
+            "zh": "機器人做什麼？"
+          },
+          "audioText": "",
+          "options": [
+            "ごはん",
+            "パン",
+            "みず",
+            "おちゃ"
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "文章中提到機器人製作好吃的麵包。"
+          }
+        },
+        {
+          "type": "reading",
+          "prompt": {
+            "ja": "ひとびとはどうやってパンをかいますか。",
+            "zh": "人們怎麼買麵包？"
+          },
+          "audioText": "",
+          "options": [
+            "なきながら",
+            "おこって",
+            "えがおで",
+            "ねむって"
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "文章提到人們帶著笑臉（えがおで）買麵包。"
+          }
+        }
+      ],
+      "dictation": [
+        {
+          "ja": "えきのかたわりにパンをうるロボットがきました。",
+          "furigana": "えきのかたわりにパンをうるロボットがきました。",
+          "accept": [
+            "えきのかたわりにパンをうるロボットがきました。",
+            "駅の傍らにパンを売るロボットが来ました。"
+          ],
+          "hint": "車站附近..."
+        }
+      ],
+      "speaking": [
+        {
+          "ja": "ロボットがパンをうります。",
+          "furigana": "ロボットがパンをうります。",
+          "zh": "機器人賣麵包。",
+          "focus": "intonation",
+          "linking": "ロボットが (robotoga) 的部分要注意自然連音"
+        }
+      ],
+      "id": "daily-2026-12-18-N5",
+      "date": "2026-12-18",
+      "level": "N5"
+    },
+    {
+      "title": {
         "ja": "あたらしいロボットがパンをかいます",
         "furigana": "あたらしいロボットがパンをかいます",
         "zh": "新機器人買麵包",
@@ -14936,262 +15169,6 @@ window.KANA_NEWS = {
       ],
       "id": "daily-2026-10-14-N5",
       "date": "2026-10-14",
-      "level": "N5"
-    },
-    {
-      "title": {
-        "ja": "猫が好きな場所",
-        "furigana": "ねこがすきなばしょ",
-        "zh": "貓咪喜歡的地方",
-        "en": "Cats' Favorite Spots"
-      },
-      "source": {
-        "title": "猫はどこが好き？ひんやり、あったか、高い場所…好みは様々",
-        "publisher": "いぬのきもち・ねこのきもちWEB MAGAZINE",
-        "url": "https://neko.benesse.ne.jp/cat/content/?id=140989",
-        "note": "原創、分級改寫之摘要，非重製原文。"
-      },
-      "summary": [
-        {
-          "ja": "猫は高い場所が好きです。そこから、色々なものを見ることができます。また、猫は暖かい場所も好きです。日差しがある窓辺は人気です。寒い日には、暖かい場所で寝ます。夏には、涼しい場所を探します。例えば、床の上や日陰です。猫は快適な場所を自分で見つけます。",
-          "furigana": "ねこはたかいばしょがすきです。そこから、いろいろなものをみることができます。また、ねこはあたたかいばしょもすきです。ひざしがあるまどべはにんきです。さむいひには、あたたかいばしょでねます。なつには、すずしいばしょをさがします。たとえば、ゆかのうえやひかげです。ねこはかいてきなばしょをじぶんでみつけます。",
-          "zh": "貓咪喜歡高處。從那裡，牠們可以看到各種東西。此外，貓咪也喜歡溫暖的地方。有陽光的窗邊很受歡迎。寒冷的日子裡，牠們會在溫暖的地方睡覺。夏天時，牠們會尋找涼爽的地方。例如，地板上或陰影處。貓咪會自己找到舒適的地方。",
-          "en": "Cats like high places. From there, they can see various things. Also, cats like warm places. Windowsills with sunlight are popular. On cold days, they sleep in warm places. In summer, they look for cool places. For example, on the floor or in the shade. Cats find comfortable spots by themselves."
-        }
-      ],
-      "vocab": [
-        {
-          "word": "場所",
-          "reading": "ばしょ",
-          "zh": "地方、場所",
-          "en": "place, location",
-          "pos": "noun",
-          "jlpt": "N5",
-          "example": {
-            "ja": "ここは静かな場所です。",
-            "zh": "這裡是一個安靜的地方。"
-          }
-        },
-        {
-          "word": "高い",
-          "reading": "たかい",
-          "zh": "高的",
-          "en": "high, tall",
-          "pos": "i-adjective",
-          "jlpt": "N5",
-          "example": {
-            "ja": "あの山は高いです。",
-            "zh": "那座山很高。"
-          }
-        },
-        {
-          "word": "見ます",
-          "reading": "みます",
-          "zh": "看",
-          "en": "to see, to look",
-          "pos": "verb",
-          "jlpt": "N5",
-          "example": {
-            "ja": "テレビを見ます。",
-            "zh": "看電視。"
-          }
-        },
-        {
-          "word": "暖かい",
-          "reading": "あたたかい",
-          "zh": "溫暖的",
-          "en": "warm",
-          "pos": "i-adjective",
-          "jlpt": "N5",
-          "example": {
-            "ja": "今日は暖かい日です。",
-            "zh": "今天是溫暖的一天。"
-          }
-        },
-        {
-          "word": "探します",
-          "reading": "さがします",
-          "zh": "尋找",
-          "en": "to search, to look for",
-          "pos": "verb",
-          "jlpt": "N5",
-          "example": {
-            "ja": "鍵を探します。",
-            "zh": "找鑰匙。"
-          }
-        }
-      ],
-      "grammar": [
-        {
-          "point": "〜ことができます",
-          "zh": "能夠〜、可以〜",
-          "en": "can do, be able to do",
-          "example": {
-            "ja": "日本語を話すことができます。",
-            "zh": "我會說日語。"
-          },
-          "note": "動詞普通形 + ことができます。表示能力或可能性。"
-        },
-        {
-          "point": "〜は〜です",
-          "zh": "〜是〜",
-          "en": "A is B",
-          "example": {
-            "ja": "これは本です。",
-            "zh": "這是書。"
-          },
-          "note": "日語中最基本的肯定句型，用於陳述事實或定義。'は' 是主題助詞。"
-        },
-        {
-          "point": "〜から",
-          "zh": "從〜、因為〜",
-          "en": "from, because",
-          "example": {
-            "ja": "日本から来ました。",
-            "zh": "我來自日本。"
-          },
-          "note": "在這裡表示起點或原因。"
-        },
-        {
-          "point": "〜ます",
-          "zh": "動詞的禮貌形結尾",
-          "en": "polite form ending for verbs",
-          "example": {
-            "ja": "毎日ご飯を食べます。",
-            "zh": "我每天吃飯。"
-          },
-          "note": "用於動詞，表示現在或將來的動作，使語氣禮貌。"
-        }
-      ],
-      "quiz": [
-        {
-          "type": "reading",
-          "prompt": {
-            "ja": "猫はどんな場所が好きですか。",
-            "zh": "貓咪喜歡什麼樣的地方？"
-          },
-          "options": [
-            "暗い場所",
-            "高い場所",
-            "狭い場所",
-            "寒い場所"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "根據文章，貓咪喜歡高處（高い場所）。"
-          }
-        },
-        {
-          "type": "vocab",
-          "prompt": {
-            "ja": "「暖かい」の反対の意味の言葉は何ですか。",
-            "zh": "「溫暖的」的反義詞是什麼？"
-          },
-          "audioText": "",
-          "options": [
-            "熱い",
-            "涼しい",
-            "寒い",
-            "明るい"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「暖かい」（溫暖的）的反義詞是「寒い」（寒冷的）。"
-          }
-        },
-        {
-          "type": "grammar",
-          "prompt": {
-            "ja": "「日本語を話すことができます。」この文の意味は何ですか。",
-            "zh": "「日本語を話すことができます。」這句話的意思是什麼？"
-          },
-          "audioText": "",
-          "options": [
-            "我喜歡說日語。",
-            "我正在說日語。",
-            "我會說日語。",
-            "我不想說日語。"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "「〜ことができます」表示能力，所以意思是「我會說日語」。"
-          }
-        },
-        {
-          "type": "cloze",
-          "prompt": {
-            "ja": "猫は______場所も好きです。",
-            "zh": "貓咪也喜歡______的地方。"
-          },
-          "audioText": "",
-          "options": [
-            "低い",
-            "狭い",
-            "暖かい",
-            "遠い"
-          ],
-          "answer": 2,
-          "explain": {
-            "zh": "文章提到貓咪喜歡高處和溫暖的地方（暖かい場所）。"
-          }
-        },
-        {
-          "type": "listening",
-          "prompt": {
-            "ja": "「猫は快適な場所を自分で見つけます。」",
-            "zh": "請聽並理解這句話的意思。"
-          },
-          "audioText": "猫は快適な場所を自分で見つけます。",
-          "options": [
-            "貓咪會替別人找舒適的地方。",
-            "貓咪會自己找舒適的地方。",
-            "貓咪不喜歡舒適的地方。",
-            "舒適的地方會找到貓咪。"
-          ],
-          "answer": 1,
-          "explain": {
-            "zh": "「自分で」表示「自己」，所以意思是「貓咪會自己找舒適的地方」。"
-          }
-        }
-      ],
-      "dictation": [
-        {
-          "ja": "猫は高い場所が好きです。",
-          "furigana": "ねこはたかいばしょがすきです。",
-          "accept": [
-            "ねこはたかいばしょがすきです",
-            "猫は高い場所が好きです"
-          ],
-          "hint": "貓咪喜歡高處。"
-        },
-        {
-          "ja": "暖かい場所で寝ます。",
-          "furigana": "あたたかいばしょでねます。",
-          "accept": [
-            "あたたかいばしょでねます",
-            "暖かい場所で寝ます"
-          ],
-          "hint": "在溫暖的地方睡覺。"
-        }
-      ],
-      "speaking": [
-        {
-          "ja": "猫は快適な場所を自分で見つけます。",
-          "furigana": "ねこはかいてきなばしょをじぶんでみつけます。",
-          "zh": "貓咪會自己找到舒適的地方。",
-          "focus": "intonation",
-          "linking": ""
-        },
-        {
-          "ja": "日差しがある窓辺は人気です。",
-          "furigana": "ひざしがあるまどべはにんきです。",
-          "zh": "有陽光的窗邊很受歡迎。",
-          "focus": "pacing",
-          "linking": ""
-        }
-      ],
-      "id": "daily-2026-10-13-N5",
-      "date": "2026-10-13",
       "level": "N5"
     }
   ]
